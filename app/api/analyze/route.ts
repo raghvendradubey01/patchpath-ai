@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { parseIssueUrl, githubJson, type RepoContext } from "@/lib/github";
+import { parseIssueUrl, githubJson } from "@/lib/github";
 import { runPipeline } from "@/lib/pipeline";
 export const runtime = "nodejs";
 const requestSchema=z.object({issueUrl:z.string().url().max(500)});
